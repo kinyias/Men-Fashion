@@ -48,6 +48,7 @@ export default function RootLayout({
   gtag('config', 'G-2MFGY07L36');
   `}
         </Script>
+        <Script src="https://kinyias-traffico.vercel.app/script.js" data-website-id="c38e6056-22de-4c6c-ab66-371c12d3b138"  strategy="afterInteractive"></Script>
       </head>
       <body className={`${beVietnamPro.className} antialiased`}>
         <QueryProvider>
